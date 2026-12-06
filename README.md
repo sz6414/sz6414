@@ -16,7 +16,7 @@ I focus on nonlinear state estimation (**EKF / EnKF / LETKF**), GNSS Radio Occul
 
 ### Selected Publications
 * **First Author** — *SOLA* (2020): WRF-based radar data assimilation sensitivity for severe rainfall prediction.
-* **Co-author** — *Weather and Forecasting* (2024), *Springer* (2021), *Monthly Weather Review* (2020).
+* **Co-author** — *Weather and Forecasting* (2024), *Springer* (2022), *Monthly Weather Review* (2020).
 
 ---
 📫 **Connect:** [LinkedIn](https://www.linkedin.com/in/hsiang-wen-cheng-54211919b/) · [satellite-od.com](https://satellite-od.com)
